@@ -12,6 +12,6 @@
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "netlify-cli": "27.29.0"
+    "netlify-cli": "27.31.0"
   }
 }
